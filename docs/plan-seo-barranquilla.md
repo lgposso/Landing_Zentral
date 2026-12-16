@@ -62,13 +62,13 @@ Frase base: **«Empresa de desarrollo de software en Barranquilla. Construimos l
 
 ### Esta semana
 
-1. **Publica los cambios** (commit y despliegue en Vercel).
-2. **Pide la reindexación en Search Console:**
+1. ~~Publica los cambios~~ **Hecho el 2026-12-16.**
+2. ~~Pide la reindexación en Search Console~~ **Hecho el 2026-12-16** para la home y `/desarrollo-a-la-medida`:
    - «Inspección de URLs» → pega `https://zentral.com.co/desarrollo-a-la-medida` → «Solicitar indexación».
    - Haz lo mismo con la home.
-3. **Vuelve a enviar el sitemap de RIPS.** En Sitemaps, `https://rips.zentral.com.co/sitemap.xml` sale «No se ha podido obtener» desde el 16 de noviembre. Hoy responde bien, así que basta con reenviarlo.
-4. **Crea el Perfil de Empresa en Google (Google Maps).** **Es lo que más va a mover la aguja:** para «empresas de desarrollo de software Barranquilla» Google muestra el mapa *antes* que los resultados normales. Los pasos exactos están en `docs/seo-local-checklist.md`, punto 1. Tarda unos días en verificarse.
-5. **Cambia la redirección de `www` en Vercel.** Hoy `www.zentral.com.co` redirige con un 307, que es temporal. En Vercel → Settings → Domains → `www.zentral.com.co` → elige «Redirect to zentral.com.co» con **308 (permanente)**.
+3. ~~Vuelve a enviar el sitemap de RIPS~~ **Reenviado el 2026-12-16.** En Sitemaps, `https://rips.zentral.com.co/sitemap.xml` sale «No se ha podido obtener» desde el 16 de noviembre. Hoy responde bien, así que basta con reenviarlo.
+4. **Verifica el Perfil de Empresa en Google (Google Maps).** **Es lo que más va a mover la aguja:** para «empresas de desarrollo de software Barranquilla» Google muestra el mapa *antes* que los resultados normales. El perfil ya existe y está completo (descripción, categorías, servicios, zonas e Instagram), pero **no es visible hasta que lo verifiques**. Google solo ofrece verificación por video: desde el celular, en business.google.com → Verificar, graba un video corto y continuo que muestre la calle o el edificio, tu espacio de trabajo y una prueba de que administras la empresa (por ejemplo, el certificado de Cámara de Comercio o el sitio abierto en el computador). Google responde en unos días.
+5. ~~Cambia la redirección de `www` en Vercel~~ **Hecho el 2026-12-16:** ahora es 308.
 
 ### Este mes
 
