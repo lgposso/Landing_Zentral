@@ -15,6 +15,7 @@ import {
   customDevPage,
   processSteps,
 } from "@/config/content";
+import { localCopy } from "@/config/services";
 import { customDevHref } from "@/config/site";
 import { OwnProducts } from "@/features/products/OwnProducts";
 import { lineStyles } from "@/lib/lines";
@@ -70,7 +71,7 @@ export default function DesarrolloALaMedidaPage() {
                     {customDevPage.heroTitle}
                   </h1>
                   <p className="mt-1 text-small font-semibold text-muted">
-                    Para empresas en Colombia
+                    En persona en el área metropolitana, y para toda Colombia
                   </p>
                 </div>
               </div>
@@ -263,6 +264,18 @@ export default function DesarrolloALaMedidaPage() {
               <p className="mt-4 max-w-[56ch] text-body text-muted">
                 {customDevPage.investmentRange}
               </p>
+            </div>
+          </div>
+
+          {/* Lo local, igual que en las páginas de cada servicio. */}
+          <div className="mt-20 grid grid-cols-1 gap-8 rounded-card bg-surface p-7 md:p-10 lg:grid-cols-12 lg:gap-10">
+            <h2 className="text-h2 text-foreground lg:col-span-5">{localCopy.title}</h2>
+            <div className="space-y-4 lg:col-span-7">
+              {localCopy.paragraphs.map((paragraph) => (
+                <p key={paragraph} className="text-body text-muted">
+                  {paragraph}
+                </p>
+              ))}
             </div>
           </div>
 

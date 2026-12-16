@@ -25,7 +25,7 @@ export const hero = {
   title: "Software a\u00a0la\u00a0medida, construido como producto.",
   /** Máximo 20 palabras: es lo que se alcanza a leer antes de decidir. */
   subtitle:
-    "Diseñamos y construimos software para tu operación, con la misma ingeniería de los productos que operamos.",
+    "Desde Barranquilla diseñamos y construimos software para tu operación, con la misma ingeniería de los productos que operamos.",
 };
 
 /* -------------------------------------------------------------------------- */
@@ -204,11 +204,14 @@ export const contactFormCopy = {
  * publicables.
  */
 export const customDevPage: CustomDevPage = {
-  keyword: "desarrollo de software a la medida Colombia",
-  metaTitle: "Desarrollo de software a la medida en Colombia",
+  // La demanda real está en «desarrollo de software Barranquilla» y «empresas
+  // de desarrollo de software Barranquilla» (autocompletado y Search Console,
+  // 2026-12-16): la ciudad va en el título, la descripción y el H1.
+  keyword: "desarrollo de software a la medida Barranquilla",
+  metaTitle: "Desarrollo de software a la medida en Barranquilla | Zentral",
   metaDescription:
-    "Software a la medida para empresas en Colombia, con la ingeniería de nuestros productos RIPS y Loyalty. El código es tuyo y la cotización es cerrada.",
-  heroTitle: "Desarrollo de software a la medida",
+    "Empresa de desarrollo de software a la medida en Barranquilla. Aplicaciones para tu operación, código tuyo y cotización cerrada. Reunión en persona.",
+  heroTitle: "Desarrollo de software a la medida en Barranquilla",
   heroSubtitle:
     "Aplicaciones construidas para tu operación, no plantillas genéricas adaptadas a la fuerza a un proceso que no es el tuyo.",
   whatItIs: [
@@ -273,7 +276,7 @@ export const customDevPage: CustomDevPage = {
       "Si en algún punto la operación cambia y la lógica del negocio cambia con ella, la aplicación se ajusta porque el código es tuyo y nosotros seguimos siendo quienes la mantienen. No hay que esperar a que un proveedor externo decida si tu caso de uso entra en su hoja de ruta, ni migrar toda la operación a una plataforma distinta porque la anterior dejó de encajar.",
     ],
   },
-  lastModified: "2026-09-28",
+  lastModified: "2026-12-16",
 };
 
 /* -------------------------------------------------------------------------- */

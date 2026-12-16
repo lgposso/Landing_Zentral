@@ -25,7 +25,7 @@ import { customDevHref, siteConfig } from "@/config/site";
  */
 
 /** Último cambio del copy de la home. Actualizar a mano al editarlo. */
-const HOME_LAST_MODIFIED = "2026-11-17";
+const HOME_LAST_MODIFIED = "2026-12-16";
 
 /** Último cambio del copy propio del índice /productos. */
 const PRODUCTS_INDEX_COPY_LAST_MODIFIED = "2026-09-28";

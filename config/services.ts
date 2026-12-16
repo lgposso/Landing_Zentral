@@ -26,7 +26,7 @@ export function customServiceHref(slug: CustomServiceSlug): string {
 export const localCopy = {
   title: "En Barranquilla, en persona.",
   paragraphs: [
-    "Zentral Solutions es una empresa de Barranquilla, inscrita en la Cámara de Comercio de Barranquilla. Nos reunimos contigo en tu empresa, en Barranquilla, Soledad o Puerto Colombia, para ver el proceso donde ocurre: quién lo hace, en qué sistema y dónde se pierde el tiempo.",
+    "Zentral Solutions es una empresa de desarrollo de software de Barranquilla, inscrita en la Cámara de Comercio de Barranquilla. Nos reunimos contigo en tu empresa, en Barranquilla, Soledad o Puerto Colombia, para ver el proceso donde ocurre: quién lo hace, en qué sistema y dónde se pierde el tiempo.",
     "Si tu empresa está en otra ciudad de Colombia, trabajamos igual por videollamada, con las mismas entregas y el mismo diagnóstico.",
   ],
 };
@@ -187,7 +187,7 @@ export const customServices: CustomService[] = [
       ],
     },
     ctaMessage: "Hola, quiero hablar sobre un agente de IA para mi empresa",
-    lastModified: "2026-11-17",
+    lastModified: "2026-12-16",
   },
 
   /* ------------------------------------------------------------------------ */
@@ -307,7 +307,7 @@ export const customServices: CustomService[] = [
       ],
     },
     ctaMessage: "Hola, quiero un chatbot de WhatsApp para mi empresa",
-    lastModified: "2026-11-17",
+    lastModified: "2026-12-16",
   },
 
   /* ------------------------------------------------------------------------ */
@@ -427,7 +427,7 @@ export const customServices: CustomService[] = [
       ],
     },
     ctaMessage: "Hola, quiero automatizar un proceso de mi empresa",
-    lastModified: "2026-11-17",
+    lastModified: "2026-12-16",
   },
 ];
 
