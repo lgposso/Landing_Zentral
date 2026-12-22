@@ -96,13 +96,13 @@ export function Navbar() {
           {/* Navegación de escritorio: las tres líneas de Zentral. Cada
               enlace lleva su marca y, sobre la home, apaga en el mapa las
               líneas que no son la suya (ver globals.css). */}
-          <ul className="hidden items-center gap-8 lg:flex">
+          <ul className="hidden items-center gap-8 min-[1140px]:flex">
             {navItems.map((item) => (
               <li key={item.href}>
                 <Link
                   href={item.href}
                   data-nav-line={item.line}
-                  className="inline-flex items-center gap-2 text-small font-bold text-foreground underline-offset-[0.35em] transition-colors duration-200 hover:text-link hover:underline"
+                  className="inline-flex items-center gap-2 whitespace-nowrap text-small font-bold text-foreground underline-offset-[0.35em] transition-colors duration-200 hover:text-link hover:underline"
                 >
                   {item.line && <LineMark line={item.line} size="xs" />}
                   {item.label}
@@ -124,7 +124,7 @@ export function Navbar() {
               ref={triggerRef}
               type="button"
               onClick={() => (menuOpen ? closeMenu(true) : setMenuOpen(true))}
-              className="inline-flex size-11 items-center justify-center rounded-button border-[1.5px] border-foreground text-foreground transition-colors duration-200 hover:bg-foreground hover:text-background lg:hidden"
+              className="inline-flex size-11 items-center justify-center rounded-button border-[1.5px] border-foreground text-foreground transition-colors duration-200 hover:bg-foreground hover:text-background min-[1140px]:hidden"
               aria-expanded={menuOpen}
               aria-controls="menu-movil"
               aria-label={menuOpen ? "Cerrar menú" : "Abrir menú"}
@@ -144,7 +144,7 @@ export function Navbar() {
         id="menu-movil"
         ref={panelRef}
         hidden={!menuOpen}
-        className="h-[calc(100dvh-72px)] overflow-y-auto border-t border-border bg-background lg:hidden"
+        className="h-[calc(100dvh-72px)] overflow-y-auto border-t border-border bg-background min-[1140px]:hidden"
       >
         <Container>
           <ul className="flex flex-col py-3">

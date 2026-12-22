@@ -15,8 +15,8 @@ import {
   customDevPage,
   processSteps,
 } from "@/config/content";
-import { localCopy } from "@/config/services";
 import { customDevHref } from "@/config/site";
+import { RipsProof } from "@/features/custom-dev/RipsProof";
 import { OwnProducts } from "@/features/products/OwnProducts";
 import { lineStyles } from "@/lib/lines";
 import { cn } from "@/lib/utils";
@@ -244,6 +244,8 @@ export default function DesarrolloALaMedidaPage() {
         </Container>
       </section>
 
+      <RipsProof title="Un software nuestro que ya funciona." />
+
       {/* Plazo, inversión y un escenario típico ----------------------------- */}
       <section
         aria-labelledby="plazo"
@@ -267,11 +269,11 @@ export default function DesarrolloALaMedidaPage() {
             </div>
           </div>
 
-          {/* Lo local, igual que en las páginas de cada servicio. */}
+          {/* Lo local. */}
           <div className="mt-20 grid grid-cols-1 gap-8 rounded-card bg-surface p-7 md:p-10 lg:grid-cols-12 lg:gap-10">
-            <h2 className="text-h2 text-foreground lg:col-span-5">{localCopy.title}</h2>
+            <h2 className="text-h2 text-foreground lg:col-span-5">{customDevPage.local.title}</h2>
             <div className="space-y-4 lg:col-span-7">
-              {localCopy.paragraphs.map((paragraph) => (
+              {customDevPage.local.paragraphs.map((paragraph) => (
                 <p key={paragraph} className="text-body text-muted">
                   {paragraph}
                 </p>
@@ -299,6 +301,23 @@ export default function DesarrolloALaMedidaPage() {
                 </p>
               ))}
             </div>
+          </div>
+        </Container>
+      </section>
+
+      {/* Preguntas --------------------------------------------------------- */}
+      <section aria-labelledby="preguntas" className="border-t border-border py-20 md:py-28">
+        <Container className="grid grid-cols-1 gap-12 lg:grid-cols-12 lg:gap-10">
+          <h2 id="preguntas" className="text-h2 text-foreground lg:col-span-4">
+            Preguntas frecuentes
+          </h2>
+          <div className="space-y-10 lg:col-span-8">
+            {customDevPage.questions.map((item) => (
+              <div key={item.question}>
+                <h3 className="text-h3 text-foreground">{item.question}</h3>
+                <p className="mt-3 max-w-[64ch] text-body text-muted">{item.answer}</p>
+              </div>
+            ))}
           </div>
         </Container>
       </section>

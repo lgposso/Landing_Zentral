@@ -74,7 +74,7 @@ export const customDevHref = "/desarrollo-a-la-medida";
  * desarrollo a la medida y los productos propios van después.
  */
 export const navItems: NavItem[] = [
-  { label: "A la medida", href: customDevHref, line: "custom" },
+  { label: "Software a la medida", href: customDevHref, line: "custom" },
   { label: "Zentral RIPS", href: "/productos/rips", line: "rips" },
   { label: "Zentral Loyalty", href: "/productos/loyalty", line: "loyalty" },
 ];

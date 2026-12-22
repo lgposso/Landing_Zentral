@@ -268,6 +268,46 @@ export const customDevPage: CustomDevPage = {
     "Entre 8 y 16 semanas según el alcance: una aplicación con un módulo y una integración no toma lo mismo que una con varios módulos y reglas de negocio complejas. El número exacto sale del diagnóstico, no antes.",
   investmentRange:
     "El costo depende completamente del alcance del desarrollo: no hay una tarifa fija ni un plan mensual, porque cada aplicación a la medida es un proyecto distinto. Se cotiza después del diagnóstico, con un número cerrado antes de comprometerte a nada.",
+  local: {
+    title: "Desarrollo de software en Barranquilla, en persona.",
+    paragraphs: [
+      "Zentral Solutions es una empresa de desarrollo de software de Barranquilla, inscrita en la Cámara de Comercio de Barranquilla. Nos reunimos contigo en tu empresa, en Barranquilla, Soledad, Puerto Colombia, Malambo o Galapa.",
+      "El diagnóstico se hace mejor donde ocurre el trabajo. Vemos con tu equipo quién registra cada dato, en qué sistema o en qué hoja de cálculo, y dónde se pierde el tiempo. De ahí sale el alcance escrito, y con él la cotización cerrada.",
+      "Durante el desarrollo, cada entrega se revisa contigo en persona o por videollamada. Si tu empresa está en otra ciudad de Colombia, trabajamos igual por videollamada.",
+    ],
+  },
+  questions: [
+    {
+      question: "¿Cuánto cuesta un software a la medida?",
+      answer:
+        "Depende del alcance, y por eso no publicamos una tarifa. Lo que más pesa es cuántos módulos tiene, con cuántos sistemas se conecta, cuántos tipos de usuario maneja y qué tan complejas son las reglas de tu negocio. Después del diagnóstico recibes una cotización cerrada, antes de comprometerte a nada.",
+    },
+    {
+      question: "¿Cuánto tarda el desarrollo?",
+      answer:
+        "Entre 8 y 16 semanas, según el alcance. No esperas hasta el final para ver resultados: hay entregas que funcionan cada pocas semanas, para que las pruebes y corrijamos a tiempo.",
+    },
+    {
+      question: "¿De quién es el código?",
+      answer:
+        "Tuyo. Recibes el código fuente completo y la documentación técnica, así que otro equipo puede continuar el trabajo si algún día lo necesitas.",
+    },
+    {
+      question: "¿Se reúnen en persona en Barranquilla?",
+      answer:
+        "Sí. Vamos a tu empresa en Barranquilla y su área metropolitana, con cita previa. Con empresas de otras ciudades de Colombia trabajamos por videollamada.",
+    },
+    {
+      question: "¿Qué pasa después de la entrega?",
+      answer:
+        "Capacitamos a tu equipo y hay un periodo de soporte para corregir lo que solo aparece con el uso real. Después, el mantenimiento mensual es opcional.",
+    },
+    {
+      question: "¿Cómo sé si necesito software a la medida o una herramienta que ya existe?",
+      answer:
+        "Si una herramienta del mercado resuelve tu proceso sin forzarlo, te conviene esa, y te lo decimos en la primera conversación. Construir tiene sentido cuando tu equipo trabaja alrededor de la herramienta en vez de con ella, o cuando ese proceso es lo que distingue a tu empresa.",
+    },
+  ],
   appliedScenario: {
     disclaimer:
       "Zentral todavía no tiene casos publicados con cifras verificables de clientes — cuando los haya, esta sección los reemplaza. Mientras tanto, así se vería aplicado a una situación típica:",
@@ -276,7 +316,7 @@ export const customDevPage: CustomDevPage = {
       "Si en algún punto la operación cambia y la lógica del negocio cambia con ella, la aplicación se ajusta porque el código es tuyo y nosotros seguimos siendo quienes la mantienen. No hay que esperar a que un proveedor externo decida si tu caso de uso entra en su hoja de ruta, ni migrar toda la operación a una plataforma distinta porque la anterior dejó de encajar.",
     ],
   },
-  lastModified: "2026-12-16",
+  lastModified: "2026-12-22",
 };
 
 /* -------------------------------------------------------------------------- */

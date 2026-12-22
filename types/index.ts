@@ -42,6 +42,10 @@ export interface CustomDevPage {
   deliverables: { title: string; description: string }[];
   timeline: string;
   investmentRange: string;
+  /** Lo local, propio de esta página: las de servicio usan `localCopy`. */
+  local: { title: string; paragraphs: string[] };
+  /** Preguntas en <h3> con la respuesta directa primero. Sin marcado FAQPage. */
+  questions: { question: string; answer: string }[];
   /**
    * Escenario ilustrativo, no un caso real de cliente — todavía no hay
    * proyectos con cifras verificables que publicar (ver Bloque C2 del brief).

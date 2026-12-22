@@ -5,18 +5,24 @@ import { Container } from "@/components/ui/Container";
 import { LineMark } from "@/components/ui/LineMark";
 import { productHref } from "@/config/products";
 
+interface RipsProofProps {
+  title?: string;
+}
+
 /**
- * La prueba de la página de automatización: Zentral RIPS es una
- * automatización que ya funciona, construida y operada por nosotros. Lo que
- * se afirma sale de config/products.ts.
+ * La prueba de las páginas de desarrollo a la medida y de automatización:
+ * Zentral RIPS ya funciona, construido y operado por nosotros. Lo que se
+ * afirma sale de config/products.ts.
  */
-export function RipsProof() {
+export function RipsProof({
+  title = "Una automatización nuestra que ya funciona.",
+}: RipsProofProps) {
   return (
     <section aria-labelledby="ya-funciona" className="border-t border-border py-16 md:py-20">
       <Container className="grid grid-cols-1 gap-10 lg:grid-cols-12 lg:gap-8">
         <div className="lg:col-span-4">
           <h2 id="ya-funciona" className="text-h3 text-foreground">
-            Una automatización nuestra que ya funciona.
+            {title}
           </h2>
         </div>
         <div className="flex items-start gap-4 lg:col-span-8">
